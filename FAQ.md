@@ -12,4 +12,4 @@ This usually happens when you run plugin in **vcs-mode** inside a **non-working 
 Running `svn info` inside working copy helps to clarify whether:
 * svn working copy upgrade is needed
 * svn upgrade is needed
-* `vcs-mode` needs to be turned off (as no working copy presents)
+* `--vcs-mode` option needs to be removed (as no working copy presents)

@@ -1,5 +1,4 @@
-* 
-Error during execution in the logs:
+### Error during execution in the logs:
 ```sh
 INTERNALERROR>   File "/var/fpwork/user/repo/test/.tox/py36-test/src/pytest-pylint-xdist-i-vcs-0.1.0/svn.py", line 21, in repository_root
 INTERNALERROR>     die('Hint: svn is not installed or of unsupported version')
